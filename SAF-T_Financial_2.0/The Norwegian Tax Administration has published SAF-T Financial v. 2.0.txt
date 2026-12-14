@@ -1,0 +1,3 @@
+The Norwegian Tax Administration has published SAF-T Financial version 2.0, together with the accompanying documentation. The new version is available for voluntary use.
+
+Any introduction of mandatory use of version 2.0 would require a public consultation process and the necessary regulatory amendments. No such process has been initiated yet, and therefore no date has been set for when version 2.0 might become mandatory.
